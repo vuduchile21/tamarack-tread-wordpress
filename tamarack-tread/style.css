@@ -1,0 +1,39 @@
+/*
+Theme Name: Tamarack & Tread
+Description: Block theme for a deck builder. Sample site for a made-up company.
+Author: Clearbench Works
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: tamarack-tread
+*/
+:root{--tread-ink:#1a1f1c;--tread-edge:max(20px,calc((100vw - 1240px)/2));--tread-gutter:clamp(20px,3vw,44px)}
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:clip}
+h1,h2,h3{font-stretch:80%;text-wrap:balance}
+p{text-wrap:pretty}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1d5fd1;outline-offset:2px}
+.wp-site-blocks>*{margin-block-start:0}
+.sample-note{font-size:14px;text-align:center;padding:7px 20px;background:#1a1f1c;color:#fff;margin:0}
+.site-head{padding-block:14px}
+.site-head .wp-block-group{flex-wrap:nowrap}
+.site-head .wp-block-site-title{white-space:nowrap;font-stretch:78%;line-height:1}
+.site-head .wp-block-site-title a{text-decoration:none;display:inline-flex;align-items:center;gap:11px}
+.site-head .wp-block-site-title a::before{content:"";width:30px;height:27px;background:repeating-linear-gradient(180deg,#bd7a45 0 7px,#6e3f1e 7px 9px,#cc8f5a 9px 16px,#6e3f1e 16px 18px);border-radius:2px}
+.site-head .wp-block-navigation a{padding-block:10px}
+.site-head .wp-block-navigation a:hover{text-decoration:underline;text-underline-offset:.3em}
+@media(min-width:600px){.site-head .wp-block-navigation__container{flex-wrap:nowrap;white-space:nowrap;column-gap:clamp(14px,2vw,24px)}}
+.site-head .is-phone a{font-weight:700;text-decoration:none;white-space:nowrap}
+.wp-block-navigation__responsive-container-open,.wp-block-navigation__responsive-container-close{padding:10px}
+.wp-element-button{min-height:48px;cursor:pointer;border:0}
+.band-lawn{background:#235233;color:#fff}
+.steps{counter-reset:s}
+.wp-block-details{border-bottom:1px solid #c9cfcb;margin:0;padding:0}
+.wp-block-details summary{font-weight:650;font-size:19px;padding:15px 0;cursor:pointer}
+.wp-block-details p{margin:0 0 18px;max-width:62ch}
+.wp-block-query-pagination{margin-top:32px}
+.is-phone .on-phone{display:none}
+@media(max-width:900px){.is-phone .on-phone{display:inline-block;padding:10px 0}.is-phone .on-desk{display:none}}
+@media(min-width:600px) and (max-width:860px){.site-head>.wp-block-group{flex-wrap:wrap;row-gap:4px}.site-head>.wp-block-group>.wp-block-group{width:100%;justify-content:space-between}}
+@media(max-width:400px){.site-head .wp-block-group{gap:12px!important}.site-head .wp-block-site-title{font-size:21px}.site-head .wp-block-site-title a{gap:8px}}

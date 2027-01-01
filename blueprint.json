@@ -1,0 +1,13 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": { "title": "Tamarack & Tread", "author": "Clearbench Works", "description": "Sample WordPress site for a made-up deck builder" },
+	"landingPage": "/",
+	"preferredVersions": { "php": "8.3", "wp": "7.2" },
+	"login": true,
+	"steps": [
+		{ "step": "installPlugin", "pluginData": { "resource": "bundled", "path": "tread-planner.zip" }, "options": { "activate": true } },
+		{ "step": "installTheme", "themeData": { "resource": "bundled", "path": "tamarack-tread.zip" }, "options": { "activate": true } },
+		{ "step": "writeFile", "path": "/tmp/sample-content.php", "data": { "resource": "bundled", "path": "sample-content.php" } },
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; require '/tmp/sample-content.php';" }
+	]
+}
